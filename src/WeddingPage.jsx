@@ -2,7 +2,7 @@ import React from "react";
 import "./WeddingPage.css";
 
 const photos = {
-  hero: "/images/p1.jeg",
+  hero: "/images/p11.jpeg",
   story: "/images/p13.jpeg",
   flowers: "/images/p3.jpeg",
   venue: "/images/p4.jpeg",
@@ -23,13 +23,13 @@ export default function WeddingPage() {
 
         <div className="vertical-names">
           <span>Chirag & Aashi</span>
-          <small>W E D D I N G</small>
+          <small>E N G A G E M E N T</small>
         </div>
 
         <div className="hero-caption">
           <span>THE BEGINNING OF FOREVER</span>
           <h1>Two hearts.<br />One beautiful story.</h1>
-          <p>27 January 2027</p>
+          <p>13 December 2026</p>
         </div>
 
         <div className="hero-scroll">SCROLL TO EXPLORE ↓</div>
@@ -132,7 +132,7 @@ export default function WeddingPage() {
       <section className="wedding-footer">
         <span>TOGETHER IS A BEAUTIFUL PLACE TO BE</span>
         <h2>Chirag <i>&</i> Aashi</h2>
-        <p>27 · 01 · 2027</p>
+        <p>13 · 12 · 2026</p>
         <div className="footer-heart">♡</div>
         <small>MADE WITH LOVE · FOREVER BEGINS HERE</small>
       </section>
