@@ -1,0 +1,400 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #eee7dc;
+}
+
+.wedding-page {
+  color: #39312a;
+  background: #f9f7f1;
+  font-family: 'Montserrat', sans-serif;
+  overflow: hidden;
+}
+
+.wedding-hero {
+  height: 780px;
+  min-height: 620px;
+  position: relative;
+  width: 100%;
+  background: #b8a58b;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  position: absolute;
+  inset: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(20,15,12,.55),
+    transparent 70%
+  );
+}
+
+.vertical-names {
+  position: absolute;
+  top: 50%;
+  left: 35px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  writing-mode: vertical-rl;
+  transform-origin: center;
+  rotate: 180deg;
+  color: white;
+}
+
+.vertical-names span {
+  font-family: 'Great Vibes', cursive;
+  font-size: 65px;
+}
+
+.vertical-names small {
+  font-size: 10px;
+  letter-spacing: 5px;
+  font-family: 'Montserrat';
+}
+
+.hero-caption {
+  position: absolute;
+  left: 13%;
+  bottom: 75px;
+  color: white;
+}
+
+.hero-caption span,
+.wedding-footer > span {
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.hero-caption h1 {
+  font-family: 'Cormorant Garamond';
+  font-size: 57px;
+  font-weight: 300;
+  line-height: 1.05;
+}
+
+.hero-caption p {
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.hero-scroll {
+  position: absolute;
+  right: 35px;
+  bottom: 35px;
+  color: white;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+/* STORY PANEL */
+
+.story-panel {
+  max-width: 1190px;
+  margin: -80px auto 0;
+  position: relative;
+  z-index: 2;
+  background: #fffefa;
+  padding: 75px 65px;
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 65px;
+  align-items: center;
+  box-shadow: 0 15px 60px #59452a15;
+}
+
+.story-image-wrap {
+  position: relative;
+  height: 390px;
+}
+
+.story-image-wrap img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+}
+
+.image-frame {
+  position: absolute;
+  border: 1px solid #c5a46e;
+  inset: 13px -13px -13px 13px;
+}
+
+.script-label {
+  font-family: 'Great Vibes', cursive;
+  color: #b29261;
+  font-size: 29px;
+}
+
+.story-content h2,
+.scrap-heading h2,
+.thankyou-section h2 {
+  font-family: 'Cormorant Garamond';
+  font-size: 37px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin: 8px 0;
+}
+
+.gold-line {
+  width: 55px;
+  height: 1px;
+  background: #b89b6b;
+  margin: 22px 0;
+}
+
+.story-content p {
+  color: #82786c;
+  font-size: 12px;
+  line-height: 2.1;
+  margin-bottom: 18px;
+}
+
+.story-content h3 {
+  font-family: 'Cormorant Garamond';
+  font-size: 23px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.story-date {
+  font-size: 9px !important;
+  letter-spacing: 2px;
+}
+
+/* SCRAPBOOK */
+
+.scrapbook {
+  max-width: 1120px;
+  margin: -25px auto 0;
+  position: relative;
+  z-index: 3;
+  background: #fffefa;
+  padding: 65px 55px;
+  transform: rotate(-1deg);
+  box-shadow: 0 10px 40px #59452a10;
+}
+
+.scrap-heading {
+  margin-bottom: 30px;
+}
+
+.scrap-heading h2 {
+  font-size: 31px;
+}
+
+.scrap-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.scrap-card {
+  background: white;
+  padding: 10px;
+  border: 1px solid #e8e0d3;
+}
+
+.scrap-card img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+}
+
+.scrap-card span {
+  display: block;
+  margin-top: 18px;
+  color: #ad936a;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.scrap-card h3 {
+  font-family: 'Cormorant Garamond';
+  font-size: 23px;
+  font-weight: 500;
+  margin: 9px 0;
+}
+
+.scrap-card p {
+  font-size: 11px;
+  color: #93877a;
+  line-height: 1.8;
+}
+
+/* FAMILY */
+
+.thankyou-section {
+  padding: 110px 30px;
+  text-align: center;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.center {
+  margin: 20px auto 45px;
+}
+
+.family-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.family-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  background: #fffefa;
+  text-align: left;
+  box-shadow: 0 5px 30px #59452a0a;
+}
+
+.family-card img {
+  height: 105px;
+  width: 105px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.family-card h3 {
+  font-family: 'Cormorant Garamond';
+  font-size: 25px;
+  margin: 0 0 5px;
+}
+
+.family-card span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #ae9369;
+}
+
+.family-card p {
+  font-size: 11px;
+  color: #95897c;
+}
+
+/* FOOTER */
+
+.wedding-footer {
+  background: #e9e0d3;
+  padding: 85px 20px;
+  text-align: center;
+}
+
+.wedding-footer h2 {
+  font-family: 'Great Vibes';
+  font-size: 65px;
+  font-weight: 400;
+  color: #8e7553;
+  margin: 25px 0 10px;
+}
+
+.wedding-footer h2 i {
+  font-family: 'Cormorant Garamond';
+  font-size: 35px;
+}
+
+.wedding-footer p {
+  letter-spacing: 5px;
+  font-size: 11px;
+}
+
+.footer-heart {
+  color: #a77f70;
+  font-size: 35px;
+  margin: 20px;
+}
+
+.wedding-footer small {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #8f806e;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+  .wedding-hero {
+    height: 680px;
+    min-height: 600px;
+  }
+
+  .vertical-names {
+    left: 12px;
+  }
+
+  .vertical-names span {
+    font-size: 43px;
+  }
+
+  .hero-caption {
+    left: 65px;
+    bottom: 85px;
+  }
+
+  .hero-caption h1 {
+    font-size: 42px;
+  }
+
+  .story-panel {
+    margin: 0;
+    padding: 40px 25px;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .story-image-wrap {
+    height: 320px;
+    margin-right: 12px;
+  }
+
+  .scrapbook {
+    margin: 20px 12px;
+    padding: 35px 20px;
+    transform: rotate(-.5deg);
+  }
+
+  .scrap-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .scrap-card img {
+    height: 230px;
+  }
+
+  .family-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .family-card {
+    padding: 18px;
+  }
+
+  .thankyou-section {
+    padding: 75px 20px;
+  }
+
+  .wedding-footer h2 {
+    font-size: 49px;
+  }
+}

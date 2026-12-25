@@ -24,6 +24,10 @@ import MemoriesGallery from './MemoriesGallery';
 import BirthdayCard from './BirthdayCard';
 import BallonsCard from './BallonsCard';
 import ProposalDay from './ProposalDay';
+import Engagement from './Engagement';
+import OurUniverse from './OurUniverse';
+import WeddingPage from './WeddingPage';
+import MemoriesGallery2 from './MemoriesGallery2';
 
 function App() {
   const [menuOpen, setMenuOpen] = React.useState(false);
@@ -158,6 +162,15 @@ function App() {
     short: "Growing stronger with every moment...",
     message: "Two months of togetherness, countless smiles and so many beautiful memories. Thank you for being such a special part of my life. I hope our story keeps getting more beautiful. ❤️"
   },
+  
+  {
+    date: "13th December",
+    title: "Our Engagement",
+    icon: InfinityIcon,
+    emoji: "♾️",
+    short: "To always stay together through every season...",
+    message: "I love you my love. Bahut bahut bahut bahut bahut saaara thankyou meri life mei aane ke liye ❤️"
+  },
   {
     date: "Forever",
     title: "Our Promise",
@@ -285,6 +298,8 @@ function App() {
           <span className="floating-heart heart-b">♥</span>
 
         </section>
+        <WeddingPage/>
+        <MemoriesGallery2/>
 
         {/* JOURNEY SECTION */}
         {/* <section className="journey section" id="journey">
@@ -462,11 +477,12 @@ function App() {
       )}
 
     </section>
-
+     {/* <OurUniverse/> */}
     <MemoriesGallery />
     <BirthdayCard />
     <BallonsCard/>
     <ProposalDay/>
+    {/* <Engagement/> */}
 
 
         {/* PROMISE SECTION */}
