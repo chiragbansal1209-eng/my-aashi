@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #160a10;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.recap {
+  height: 100svh;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  color: #fff7ee;
+  background: #241019;
+}
+
+.film-grain {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  opacity: .12;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
+}
+
+.top-bar {
+  position: absolute;
+  z-index: 10;
+  top: 25px;
+  left: 6%;
+  right: 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.monogram {
+  font: 27px 'Cormorant Garamond', serif;
+  color: #e5c18b;
+}
+
+.monogram span { font-size: 13px; }
+
+.scene-count {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.progress-track {
+  position: absolute;
+  top: 65px;
+  left: 6%;
+  right: 6%;
+  z-index: 10;
+  display: flex;
+  gap: 5px;
+}
+
+.progress-segment {
+  height: 2px;
+  background: #ffffff50;
+  flex: 1;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #e8c48d;
+  transition: width .05s linear;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  animation: sceneEnter 1.2s ease both;
+}
+
+.scene-background {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: cinematicZoom 7s ease both;
+}
+
+.scene-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    #160a1060 0%,
+    #160a1030 35%,
+    #160a1090 100%
+  );
+}
+
+.scene.cover .scene-shade,
+.scene.final .scene-shade {
+  background: linear-gradient(
+    120deg,
+    #220d18c9,
+    #42192b77,
+    #160a10bb
+  );
+}
+
+.scene-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  padding: 25px;
+  animation: textReveal 1.4s .2s both;
+}
+
+.scene-date {
+  display: block;
+  color: #e7c48e;
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+}
+
+.scene h1 {
+  font: 400 clamp(45px, 9vw, 100px)/1.03
+    'Cormorant Garamond', serif;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 30px #0007;
+}
+
+.scene-content p {
+  max-width: 570px;
+  margin: 25px auto 0;
+  color: #f0ded8;
+  font: 400 17px/1.8 'Cormorant Garamond', serif;
+}
+
+.gold-line {
+  width: 55px;
+  height: 1px;
+  background: #e4bd82;
+  margin: 27px auto;
+}
+
+.intro-heart {
+  color: #e4bd82;
+  font-size: 35px;
+  margin-bottom: 30px;
+  animation: heartbeat 2s infinite;
+}
+
+.names {
+  margin-top: 45px;
+  color: #e6c48f;
+  font: 22px 'Cormorant Garamond', serif;
+  letter-spacing: 5px;
+}
+
+.names span {
+  color: white;
+  font-style: italic;
+}
+
+.scene-footer {
+  position: absolute;
+  bottom: 35px;
+  z-index: 2;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #e7c48e;
+}
+
+.forever {
+  margin-top: 45px;
+  font: 35px 'Cormorant Garamond', serif;
+  color: #e7c48e;
+}
+
+.forever span { color: white; }
+
+.pause-button {
+  position: absolute;
+  z-index: 20;
+  bottom: 25px;
+  right: 25px;
+  border: 1px solid #ffffff55;
+  background: #24101988;
+  color: white;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+}
+
+.ending {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: radial-gradient(
+    ellipse at center,
+    #612b3d,
+    #260e19 75%
+  );
+  animation: sceneEnter 1.5s ease both;
+}
+
+.ending-content {
+  position: relative;
+  padding: 25px;
+  animation: textReveal 1.5s .3s both;
+}
+
+.ending-heart {
+  font-size: 38px;
+  color: #e5bd83;
+  margin: 25px;
+  animation: heartbeat 2s infinite;
+}
+
+.ending h1 {
+  font: 400 clamp(65px, 11vw, 105px)/.95
+    'Cormorant Garamond', serif;
+}
+
+.ending p {
+  max-width: 420px;
+  color: #e7d1d2;
+  font: 17px/1.8 'Cormorant Garamond', serif;
+  margin: 25px auto;
+}
+
+.ending h2 {
+  font: italic 34px 'Cormorant Garamond', serif;
+  color: #e5bd83;
+  margin: 30px 0;
+}
+
+.ending h2 span { color: white; }
+
+.end-caption {
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: #e5bd83;
+}
+
+.ending button {
+  display: block;
+  margin: 35px auto 0;
+  background: transparent;
+  border: 1px solid #dcb77f;
+  color: #f2d6a5;
+  padding: 13px 24px;
+  letter-spacing: 2px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+@keyframes cinematicZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.13); }
+}
+
+@keyframes sceneEnter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+
+@media (max-width: 600px) {
+  .top-bar { top: 20px; }
+  .progress-track { top: 55px; }
+  .scene-content { padding: 20px; }
+  .scene-date {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+  .scene-content p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .scene-footer { bottom: 27px; }
+  .ending-content { padding: 20px; }
+  .ending p { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+  }
+}

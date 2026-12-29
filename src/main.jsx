@@ -28,6 +28,7 @@ import Engagement from './Engagement';
 import OurUniverse from './OurUniverse';
 import WeddingPage from './WeddingPage';
 import MemoriesGallery2 from './MemoriesGallery2';
+import Recap from './Recap';
 
 function App() {
   const [menuOpen, setMenuOpen] = React.useState(false);
@@ -298,6 +299,7 @@ function App() {
           <span className="floating-heart heart-b">♥</span>
 
         </section>
+        <Recap/>
         <WeddingPage/>
         <MemoriesGallery2/>
 
